@@ -1,0 +1,15 @@
+# Dépendances pour le générateur de fiches produits PrestaShop
+# Python 3.10+
+
+# Manipulation de données et fichiers Excel/CSV
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# API OpenAI ChatGPT
+openai>=1.12.0
+
+# Barre de progression
+tqdm>=4.66.0
+
+# Optionnel : amélioration de la performance
+# xlsxwriter>=3.1.0  # Alternative pour l'écriture Excel plus rapide
